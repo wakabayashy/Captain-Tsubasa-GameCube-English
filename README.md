@@ -30,3 +30,11 @@ The aim is to make the Japanese game accessible to English-speaking players. Tra
 ## Disclaimer
 
 This is an unofficial fan localization project and is not affiliated with Konami or the original rights holders. No original game disc image or copyrighted game files are distributed. Please use your own legally obtained copy.
+
+## First Look - December 2026
+
+<!-- december-2026-preview -->
+
+![English title screen and main menu - work in progress](screenshots/08_Captain_Tsubasa.png)
+
+*English title screen and main menu - work in progress*
