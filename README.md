@@ -1,6 +1,6 @@
 # Captain Tsubasa: Challenge of the Golden Generation — Nintendo GameCube English Localization
 
-> **Status: English localization — early development.**
+> **Status: Public Release Candidate — RC1.**
 
 An independent English localization project for the Japanese Nintendo GameCube game **Captain Tsubasa: Ōgon Sedai no Chōsen** (キャプテン翼 ～黄金世代の挑戦～), released by Konami in Japan in 2002.
 
@@ -10,12 +10,12 @@ The English title used for this project is **Captain Tsubasa: Challenge of the G
 
 - **Target platform:** Nintendo GameCube (Japanese version)
 - **Game ID:** GKTJA4
-- **Development:** Early stage
-- **Title screen:** Initial English logo and main menu work shown in-game
-- **Beta testing:** Not started
-- **Public release:** Not announced
+- **Current status:** Public Release Candidate — RC1
+- **Localization:** Title screen, menus and the in-game content shown in the project screenshots
+- **Human playthrough:** No complete human playthrough has been performed yet
+- **Player feedback:** Welcome; reported issues will be investigated and corrected
 
-The aim is to make the Japanese game accessible to English-speaking players. Translation, editing, graphical localization and technical integration are planned; the first title-screen and menu results are already visible.
+The aim is to make the Japanese game accessible to English-speaking players. The current RC1 makes the localized build available as a release candidate. No complete human playthrough has been performed yet, so feedback from players is welcome. I will investigate and correct reported translation, graphical, progression and technical issues in future revisions.
 
 ## Community
 
