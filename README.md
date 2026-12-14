@@ -6,6 +6,14 @@ An independent English localization project for the Japanese Nintendo GameCube g
 
 The English title used for this project is **Captain Tsubasa: Challenge of the Golden Generation**.
 
+## Download
+
+**[English RC1 — GitHub Release](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/tag/v1.0-rc1)**
+
+[Direct ZIP download](https://github.com/wakabayashy/Captain-Tsubasa-GameCube-English/releases/download/v1.0-rc1/Captain_Tsubasa_Golden_Generation_GameCube_English_RC1.zip)
+
+The ZIP contains a Windows installer that applies the English localization to your own clean Japanese ISO (game ID **GKTJA4**) and creates a separate English ISO. The original ISO is not modified. Source-file hashes are checked before patching. The package contains patch data and tools only; no original game files or full disc images are distributed.
+
 ## Current Status
 
 - **Target platform:** Nintendo GameCube (Japanese version)
